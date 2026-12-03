@@ -2,6 +2,10 @@
 
 # Laravel Rust Favicon Proxy
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-favicon-proxy/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-favicon-proxy?style=flat-square)](LICENSE.md)
+
 Same-origin favicon proxy for [Laravel for Rust](https://laravel.com/rust). It fetches a domain's icon from an upstream (Google's favicon service by default). Hits are cached for days and misses for hours. Only raster images under a size cap are served, and anything else falls back to a transparent 1×1 PNG.
 
 The proxy keeps third-party favicon requests (and your visitors' IPs) off external hosts, and keeps your CSP `img-src` at `'self'`.

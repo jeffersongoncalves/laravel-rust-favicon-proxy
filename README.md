@@ -18,7 +18,7 @@ Rust port of [jeffersongoncalves/laravel-favicon-proxy](https://github.com/jeffe
 
 ```toml
 [dependencies]
-laravel-rust-favicon-proxy = { git = "https://github.com/jeffersongoncalves/laravel-rust-favicon-proxy" }
+laravel-rust-favicon-proxy = "0.2"
 ```
 
 ```rust

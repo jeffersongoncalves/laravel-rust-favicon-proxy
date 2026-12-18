@@ -80,8 +80,7 @@ async fn caches_hits_and_misses_and_rejects_svg_and_large() {
 
 #[tokio::test]
 async fn route_falls_back_to_a_transparent_png() {
-    let mut env = Env::default();
-    env.set(vec![(
+    let env = Env::from_iter::<Vec<(String, String)>>(vec![(
         "APP_KEY".into(),
         "base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=".into(),
     )]);
